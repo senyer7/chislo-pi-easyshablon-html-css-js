@@ -12,9 +12,15 @@ body {
 }
 
 .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
     max-width: 800px;
-    margin: 40px auto;
+    margin: 0 auto;
     padding: 20px;
+    box-sizing: border-box;
 }
 
 h1 {
@@ -189,3 +195,4 @@ h1 {
         margin: 15px;
     }
 }
+
